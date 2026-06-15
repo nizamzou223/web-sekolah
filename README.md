@@ -1,15 +1,6 @@
 # Website Profil dan Manajemen Sekolah menguunakan CodeIgniter 4 Framework
 Aplikasi website profil dan manajemen sekolah dari [Java Web Media](https://javawebmedia.com/) dengan berbagai fitur yang semoga bermanfaat. 
 
-Demo unofficial sementara https://haqi.sch.id/
-
-Spesifikasi Teknis Source Code
-Website ini dikembangkan dengan beberapa spesifikasi:
-1. Dikembangan dengan Codeigniter 4. Pastikan teman-teman membaca Server Requirements dari CI4 ini yah.
-2. Template Admin menggunakan AdminLTE 3.2.0. Bisa diakses di https://adminlte.io/
-3. Template front end menggunakan Sandbox - Modern & Multipurpose Bootstrap 5 Template 3.4.0 dari https://sandbox.elemisthemes.com/.
-4. Notifikasi menggunakan Sweetalert
-5. Datatables dan plugin export
 
 # Fitur-fitur Website meliputi:
 
